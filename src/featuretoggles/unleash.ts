@@ -10,7 +10,7 @@ import {allTogglesDisabled, isLocalOverrideAllowed, localDevelopmentToggles, unl
 const unleashEnvironment = process.env.NEXT_PUBLIC_DIGISOS_ENV === "prod" ? "production" : "development";
 
 /*
- * Lokalt og i mock kan toggles overstyres med cookies. Navnet er togglenavnet, verdien "true" eller "false".
+ * Lokalt, i mock og i e2e kan toggles overstyres med cookies. Navnet er togglenavnet, verdien "true" eller "false".
  * Eksempel: sosialhjelp.soknad.ny_introside=false
  */
 const overrideTogglesWithCookies = async (toggles: IToggle[]): Promise<IToggle[]> => {
@@ -35,7 +35,7 @@ export async function getToggles(): Promise<IToggle[]> {
     }
 
     if (process.env.NEXT_PUBLIC_DIGISOS_ENV === "e2e") {
-        return localDevelopmentToggles();
+        return overrideTogglesWithCookies(localDevelopmentToggles());
     }
 
     try {

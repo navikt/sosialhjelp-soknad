@@ -3,6 +3,11 @@ import {http, HttpResponse, type JsonBodyType} from "msw";
 
 export const runtime = "nodejs";
 
+const HANDLERS = {GET: http.get, POST: http.post, PUT: http.put, DELETE: http.delete} as const;
+type AllowedMethod = keyof typeof HANDLERS;
+const isAllowedMethod = (value: unknown): value is AllowedMethod =>
+    typeof value === "string" && Object.hasOwn(HANDLERS, value);
+
 export async function POST(request: NextRequest) {
     if (process.env.NEXT_PUBLIC_DIGISOS_ENV !== "e2e") {
         return NextResponse.json({error: "Not found"}, {status: 404});
@@ -13,10 +18,11 @@ export async function POST(request: NextRequest) {
         return NextResponse.json({error: "Invalid request"}, {status: 400});
     }
 
-    const {endpoint, response, statusCode} = body as {
+    const {endpoint, response, statusCode, method} = body as {
         endpoint?: unknown;
         response?: JsonBodyType;
         statusCode?: unknown;
+        method?: unknown;
     };
 
     const {e2eServer} = await import("../../../../mocks/e2eServer");
@@ -29,13 +35,18 @@ export async function POST(request: NextRequest) {
         typeof endpoint !== "string" ||
         !endpoint.startsWith("*/sosialhjelp/soknad-api/") ||
         (statusCode !== undefined &&
-            (typeof statusCode !== "number" || !Number.isInteger(statusCode) || statusCode < 100 || statusCode > 599))
+            (typeof statusCode !== "number" ||
+                !Number.isInteger(statusCode) ||
+                statusCode < 100 ||
+                statusCode > 599)) ||
+        (method !== undefined && !isAllowedMethod(method))
     ) {
         return NextResponse.json({error: "Invalid mock configuration"}, {status: 400});
     }
 
+    const handler = HANDLERS[method === undefined ? "GET" : method];
     e2eServer.use(
-        http.get(endpoint, () => HttpResponse.json(response, {status: statusCode === undefined ? 200 : statusCode}))
+        handler(endpoint, () => HttpResponse.json(response, {status: statusCode === undefined ? 200 : statusCode}))
     );
 
     return NextResponse.json({success: true});

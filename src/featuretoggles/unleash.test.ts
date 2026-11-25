@@ -66,6 +66,14 @@ describe("getToggles", () => {
 
         expect(await getToggles()).toEqual([expect.objectContaining({enabled: true})]);
     });
+
+    it("lar cookie overstyre toggles i e2e", async () => {
+        vi.stubEnv("NEXT_PUBLIC_DIGISOS_ENV", "e2e");
+        cookieValues.set("sosialhjelp.soknad.test", "false");
+        const {getToggles} = await importUnleash();
+
+        expect(await getToggles()).toEqual([expect.objectContaining({enabled: false})]);
+    });
 });
 
 describe("getFlag", () => {
