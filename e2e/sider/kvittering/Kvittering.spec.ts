@@ -1,5 +1,6 @@
 import {test, expect, Page} from "@playwright/test";
-import {KvitteringDto, SessionResponse} from "../../../src/generated/model";
+import {KvitteringDto} from "../../../src/generated/model";
+import {createMswHelper} from "../../helpers/msw-helpers";
 
 const DIGISOS_ID = "kvittering-test-id";
 const KVITTERING = {
@@ -16,28 +17,16 @@ const innsynUrlPattern = new RegExp(`^http://localhost:(?:3000|3002)/sosialhjelp
 // Låser nettleserens språk og tidssone, så testen ikke avhenger av maskinen den kjører på (CI bruker en-US og UTC)
 test.use({locale: "nb-NO", timezoneId: "Europe/Oslo"});
 
-test.beforeEach(async ({page}) => {
-    await page.route("**/api/**", (route) => route.abort());
-    await page.route("**/informasjon/session", (route) =>
-        route.fulfill({
-            status: 200,
-            contentType: "application/json",
-            body: JSON.stringify({
-                userBlocked: false,
-                daysBeforeDeletion: 14,
-                open: [],
-                numRecentlySent: 0,
-                maxUploadSizeBytes: 10485760,
-                personId: "12345678901",
-            } satisfies SessionResponse),
-        })
-    );
-    await page.route(`**/api/soknad-api/kvittering/${DIGISOS_ID}`, (route) =>
-        route.fulfill({status: 200, contentType: "application/json", body: JSON.stringify(KVITTERING)})
-    );
-});
+test("should show the receipt with submission time, link to innsyn and PDF download", async ({
+    page,
+    request,
+    baseURL,
+}) => {
+    if (!baseURL) throw new Error("Playwright baseURL must be configured");
+    const msw = createMswHelper(request, baseURL);
+    await msw.reset();
+    await msw.mockKvittering(DIGISOS_ID, KVITTERING);
 
-test("should show the receipt with submission time, link to innsyn and PDF download", async ({page}) => {
     await page.goto(`/sosialhjelp/soknad/nb/kvittering/${DIGISOS_ID}`);
 
     await expectKvittering(page);
@@ -61,10 +50,15 @@ async function expectKvittering(page: Page) {
     );
 }
 
-test("should not show the receipt when the backend rejects the digisos id as malformed", async ({page}) => {
-    await page.route("**/api/soknad-api/kvittering/ikke-en-uuid", (route) =>
-        route.fulfill({status: 400, contentType: "application/json", body: JSON.stringify({})})
-    );
+test("should not show the receipt when the backend rejects the digisos id as malformed", async ({
+    page,
+    request,
+    baseURL,
+}) => {
+    if (!baseURL) throw new Error("Playwright baseURL must be configured");
+    const msw = createMswHelper(request, baseURL);
+    await msw.reset();
+    await msw.mockKvittering("ikke-en-uuid", {}, 400);
 
     await page.goto("/sosialhjelp/soknad/nb/kvittering/ikke-en-uuid");
 
