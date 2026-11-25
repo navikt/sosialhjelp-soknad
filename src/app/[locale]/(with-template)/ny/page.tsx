@@ -1,12 +1,12 @@
-"use client";
 import {redirect} from "next/navigation";
 import NySoknadInnhold from "./NySoknadInnhold";
 import StartSoknadKnapp from "./StartSoknadKnapp";
-import {useFlag} from "../../../../featuretoggles/context";
+import {getFlag, getToggles} from "../../../../featuretoggles/unleash";
 import {SoknadSide} from "../../../../components/SoknadSide";
 
-const Page = () => {
-    const nyIntroside = useFlag("sosialhjelp.soknad.nyIntroside").enabled;
+const Page = async () => {
+    const toggles = await getToggles();
+    const nyIntroside = getFlag("sosialhjelp.soknad.nyIntroside", toggles).enabled;
     if (!nyIntroside) {
         redirect("/");
     }

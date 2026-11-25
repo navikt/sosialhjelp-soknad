@@ -1,3 +1,4 @@
+"use client";
 import {ArrowRightIcon} from "@navikt/aksel-icons";
 import {BodyLong, Button, Checkbox, ErrorMessage, InlineMessage, Link, Loader} from "@navikt/ds-react";
 import {useTranslations} from "next-intl";
