@@ -1,42 +1,56 @@
-import {cookies, headers} from "next/headers";
+import "server-only";
+import {headers} from "next/headers";
 import digisosConfig from "../../config.ts";
 
-const getAuthorizationHeader = async (): Promise<string> => (await headers()).get("authorization") ?? "";
+/**
+ * Feil fra soknad-api ved kall fra serveren.
+ * Inneholder bare status og sti. Svarteksten fra backend og tokenet holdes utenfor,
+ * fordi feilmeldinger havner i logger og Faro.
+ */
+export class AuthenticatedFetchError extends Error {
+    constructor(
+        public readonly status: number,
+        public readonly pathname: string
+    ) {
+        super(`soknad-api svarte ${status} på ${pathname}`);
+        this.name = "AuthenticatedFetchError";
+    }
+}
 
-const getRequestCookies = async (): Promise<string> => {
-    const requestCookies = await cookies();
-    return requestCookies
-        .getAll()
-        .map((cookie) => `${cookie.name}=${cookie.value}`)
-        .join("; ");
+// Internt i clusteret, samme mål som proxyen i src/app/api/soknad-api/[...path]/route.ts.
+const buildUrl = (path: string): URL => {
+    if (!digisosConfig.proxy) throw new Error("soknad-api proxy er ikke konfigurert");
+    const {hostname, basePath, https, port} = digisosConfig.proxy;
+    const protocol = https ? "https" : "http";
+    const portPart = port ? `:${port}` : "";
+    return new URL(`${protocol}://${hostname}${portPart}${basePath}${path}`);
 };
 
-const getBody = <T>(c: Response | Request): Promise<T> => {
-    const contentType = c.headers.get("content-type");
-    if (contentType?.includes("application/json")) return c.json();
-    return c.text() as Promise<T>;
-};
+// I e2e finnes ingen Wonderwall, så forespørselen har ikke token. MSW svarer i stedet for soknad-api.
+const isE2e = () => process.env.NEXT_PUBLIC_DIGISOS_ENV === "e2e";
 
-const getHeaders = async (initHeaders?: HeadersInit): Promise<HeadersInit> => {
-    const headers = new Headers(initHeaders);
+/**
+ * Kaller soknad-api fra en server component med brukerens token.
+ * Brukes som mutator av orval-målet soknad-api-ssr.
+ */
+export const authenticatedFetch = async <T>(path: string, options: RequestInit = {}): Promise<T> => {
+    const authorization = (await headers()).get("authorization");
+    if (!authorization && !isE2e()) {
+        throw new Error("Mangler Authorization-header. Kom forespørselen via Wonderwall?");
+    }
 
-    const authHeader = await getAuthorizationHeader();
-    if (authHeader) headers.set("Authorization", authHeader);
+    const requestHeaders = new Headers(options.headers);
+    if (authorization) requestHeaders.set("Authorization", authorization);
 
-    const requestCookies = await getRequestCookies();
-    if (requestCookies) headers.set("Cookie", requestCookies);
+    const url = buildUrl(path);
+    const response = await fetch(url, {...options, headers: requestHeaders, cache: "no-store"});
 
-    return headers;
-};
+    if (!response.ok) {
+        throw new AuthenticatedFetchError(response.status, url.pathname);
+    }
 
-export const authenticatedFetch = async <T>(url: string, options: RequestInit = {}): Promise<T> => {
-    const absoluteUrl = new URL(digisosConfig.baseURL + url.slice(1));
-
-    const response = await fetch(absoluteUrl, {...options, headers: await getHeaders(options.headers)});
-    if (!response.ok) throw new Error(`Failed to fetch ${absoluteUrl}: ${response.status} ${response.statusText}`);
-
-    const data = await getBody<T>(response);
-    return {status: response.status, data, headers: response.headers} as T;
+    if (response.status === 204) return undefined as T;
+    return (await response.json()) as T;
 };
 
 export default authenticatedFetch;
