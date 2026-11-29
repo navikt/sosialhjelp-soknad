@@ -36,8 +36,8 @@
                 "item1": {
                     "title": "Informasjon vi henter om deg",
                     "p1": "I tillegg til opplysningene du gir i søknaden, henter vi automatisk inn disse opplysningene om deg fra andre offentlige registre når du starter søknaden:",
-                    "liste": "<li>Statsborgerskap, adresse og familieforhold fra Folkeregisteret</li><li>Kontonummer</li><li>Telefonnummer fra Kontakt- og reservasjonsregisteret</li><li>Arbeidsforhold fra Arbeidsgiver- og arbeidstakerregisteret</li><li>Utbetalinger fra Nav</li>",
-                    "p2": "I søknaden kan du selv velge å samtykke til at vi henter opplysninger om dine inntekter (hentes fra Skatteetaten) og bostøtte fra Husbanken.",
+                    "liste": "<li>Statsborgerskap, adresse og familieforhold fra Folkeregisteret</li><li>Kontonummer</li><li>Telefonnummer fra Kontakt- og reservasjonsregisteret</li><li>Arbeidsforhold fra Arbeidsgiver- og arbeidstakerregisteret</li><li>Utbetalinger fra Nav</li><li>Inntektsopplysninger fra Skatteetaten</li>",
+                    "p2": "I søknaden kan du selv velge å samtykke til at vi henter informasjon om bostøtte fra Husbanken.",
                     "p3": "Du kan <a>lese mer om hvordan Nav behandler personopplysninger (åpnes i ny fane)</a>"
                 },
                 "item2": {
