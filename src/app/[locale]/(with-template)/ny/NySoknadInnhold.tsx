@@ -26,6 +26,7 @@ const NySoknadInnhold = () => {
                             <List as="ol" className="mt-2 mb-7">
                                 {t.rich("forDuSoker.accordion.item1.liste", {
                                     li: (chuncks) => <ListItem>{chuncks}</ListItem>,
+                                    b: (chuncks) => <b>{chuncks}</b>,
                                 })}
                             </List>
                             <BodyLong className="mb-2">
@@ -62,7 +63,11 @@ const NySoknadInnhold = () => {
                 <Heading level="2" size="medium" spacing className="lg:text-[32px]">
                     {t("personopplysninger.title")}
                 </Heading>
-                <BodyLong spacing>{t("personopplysninger.tekst")}</BodyLong>
+                <BodyLong spacing>
+                    {t.rich("personopplysninger.tekst", {
+                        b: (chunks) => <b>{chunks}</b>,
+                    })}
+                </BodyLong>
                 <Accordion>
                     <AccordionItem>
                         <AccordionHeader>{t("personopplysninger.accordion.item1.title")}</AccordionHeader>
