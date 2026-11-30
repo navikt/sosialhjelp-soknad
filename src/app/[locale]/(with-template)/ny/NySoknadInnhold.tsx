@@ -2,6 +2,7 @@ import {Accordion, BodyLong, GuidePanel, Heading, HStack, Link, List} from "@nav
 import {AccordionContent, AccordionHeader, AccordionItem} from "@navikt/ds-react/Accordion";
 import {ListItem} from "@navikt/ds-react/List";
 import {useTranslations} from "next-intl";
+import {umamiTrack} from "../../../umami";
 
 const NySoknadInnhold = () => {
     const t = useTranslations("NySoknad");
@@ -20,7 +21,16 @@ const NySoknadInnhold = () => {
                 </Heading>
                 <BodyLong spacing>{t("forDuSoker.tekst")}</BodyLong>
                 <Accordion>
-                    <AccordionItem>
+                    <AccordionItem
+                        onOpenChange={(open: boolean) => {
+                            if (open) {
+                                umamiTrack("Introside - Accordion opened", {
+                                    accordion: "Før du søker",
+                                    item: "Nyttig å vite før du søker",
+                                });
+                            }
+                        }}
+                    >
                         <AccordionHeader>{t("forDuSoker.accordion.item1.title")}</AccordionHeader>
                         <AccordionContent>
                             <List as="ol" className="mt-2 mb-7">
@@ -45,7 +55,16 @@ const NySoknadInnhold = () => {
                             </BodyLong>
                         </AccordionContent>
                     </AccordionItem>
-                    <AccordionItem>
+                    <AccordionItem
+                        onOpenChange={(open: boolean) => {
+                            if (open) {
+                                umamiTrack("Introside - Accordion opened", {
+                                    accordion: "Før du søker",
+                                    item: "Se eksempler på hvilken dokumentasjon vi kan be om",
+                                });
+                            }
+                        }}
+                    >
                         <AccordionHeader>{t("forDuSoker.accordion.item2.title")}</AccordionHeader>
                         <AccordionContent>
                             <List className="mt-2 mb-7">
@@ -69,7 +88,16 @@ const NySoknadInnhold = () => {
                     })}
                 </BodyLong>
                 <Accordion>
-                    <AccordionItem>
+                    <AccordionItem
+                        onOpenChange={(open: boolean) => {
+                            if (open) {
+                                umamiTrack("Introside - Accordion opened", {
+                                    accordion: "Innhenting og behandling av personopplysninger",
+                                    item: "Informasjon vi henter om deg",
+                                });
+                            }
+                        }}
+                    >
                         <AccordionHeader>{t("personopplysninger.accordion.item1.title")}</AccordionHeader>
                         <AccordionContent>
                             <BodyLong className="mt-2" spacing>
@@ -97,7 +125,16 @@ const NySoknadInnhold = () => {
                             </BodyLong>
                         </AccordionContent>
                     </AccordionItem>
-                    <AccordionItem>
+                    <AccordionItem
+                        onOpenChange={(open: boolean) => {
+                            if (open) {
+                                umamiTrack("Introside - Accordion opened", {
+                                    accordion: "Innhenting og behandling av personopplysninger",
+                                    item: "Slik behandler vi personopplysninger",
+                                });
+                            }
+                        }}
+                    >
                         <AccordionHeader>{t("personopplysninger.accordion.item2.title")}</AccordionHeader>
                         <AccordionContent>
                             <BodyLong className="mt-2" spacing>
