@@ -36,8 +36,8 @@
                 "item1": {
                     "title": "Information we collect about you",
                     "p1": "In addition to the information you provide in the application, we automatically collect the following information about you from other public registers when you start the application:",
-                    "liste": "<li>Citizenship, address and family relationships from the National Population Register</li><li>Bank account number</li><li>Telephone number from the Contact and Reservation Register</li><li>Employment relationships from the Employer and Employee Register</li><li>Payments from Nav</li>",
-                    "p2": "In the application, you can choose to consent to us collecting information about your income (from the Norwegian Tax Administration) and housing benefit from Husbanken.",
+                    "liste": "<li>Citizenship, address and family relationships from the National Population Register</li><li>Bank account number</li><li>Telephone number from the Contact and Reservation Register</li><li>Employment relationships from the Employer and Employee Register</li><li>Payments from Nav</li><li>Income information from the Norwegian Tax Administration</li>",
+                    "p2": "In the application, you can choose to consent to us retrieving information about housing support from Husbanken.",
                     "p3": "You can <a>read more about how Nav processes personal data (opens in a new tab)</a>"
                 },
                 "item2": {
