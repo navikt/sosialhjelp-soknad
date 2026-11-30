@@ -19,7 +19,7 @@
             "accordion": {
                 "item1": {
                     "title": "Nyttig å vite før du søker",
-                    "liste": "<li>Fyll ut søknaden så godt du kan, og skriv tydelig hva du trenger hjelp eller penger til.</li><li> Du kan sende inn søknaden selv om du ikke har lastet opp dokumentasjon. Noen av opplysningene du gir underveis, kan du bli bedt om å dokumentere. </li><li>Vi lagrer svarene dine automatisk mens du fyller ut, så du kan ta pauser underveis. Du kan også trykke på Lagre søknaden, hvis du vil avslutte og fortsette på et senere tidspunkt. Påbegynte søknader lagres i 14 dager.</li><li>Søknaden din behandles så fort som mulig.</li>",
+                    "liste": "<li>Fyll ut søknaden så godt du kan, og skriv tydelig hva du trenger hjelp eller penger til.</li><li>Du kan sende inn søknaden selv om du ikke har lastet opp dokumentasjon. Noen av opplysningene du gir underveis, kan du bli bedt om å dokumentere.</li><li>Vi lagrer svarene dine automatisk mens du fyller ut, så du kan ta pauser underveis. Du kan også trykke på <b>Lagre søknaden</b>, hvis du vil avslutte og fortsette på et senere tidspunkt. Påbegynte søknader lagres i 14 dager.</li><li>Søknaden din behandles så fort som mulig.</li>",
                     "tekst": "Ønsker du å vite mer? <a>Les mer om økonomisk sosialhjelp (åpnes i ny fane).</a>"
                 },
                 "item2": {
@@ -31,7 +31,7 @@
         },
         "personopplysninger": {
             "title": "Innhenting og behandling av personopplysninger",
-            "tekst": "Vi innhenter opplysninger automatisk fra offentlige registre. Ved å trykke på knappen Start søknaden nederst på siden, godtar du dette.",
+            "tekst": "Vi innhenter opplysninger automatisk fra offentlige registre. Ved å trykke på knappen <b>Start søknaden</b> nederst på siden, godtar du dette.",
             "accordion": {
                 "item1": {
                     "title": "Informasjon vi henter om deg",
