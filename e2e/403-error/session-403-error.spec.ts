@@ -1,19 +1,22 @@
 import {test, expect} from "@playwright/test";
+import {createMswHelper} from "../helpers/msw-helpers";
+
+const SESSION_ENDPOINT = "*/sosialhjelp/soknad-api/informasjon/session";
+
+// Sesjonen hentes både på serveren (layout) og i nettleseren, så den må mockes med MSW og ikke page.route.
+let msw: ReturnType<typeof createMswHelper>;
+
+test.beforeEach(async ({request, baseURL}) => {
+    if (!baseURL) throw new Error("Playwright baseURL must be configured");
+    msw = createMswHelper(request, baseURL);
+    await msw.reset();
+});
 
 test.describe("Session Info 403 Error", () => {
     test("should display PersonbeskyttelseFeilmelding when useGetSessionInfo returns 403 with NoAccess error", async ({
         page,
     }) => {
-        await page.route("**/informasjon/session", async (route) => {
-            await route.fulfill({
-                status: 403,
-                contentType: "application/json",
-                body: JSON.stringify({
-                    error: "NoAccess",
-                    message: "Access denied",
-                }),
-            });
-        });
+        await msw.mockEndpoint(SESSION_ENDPOINT, {error: "NoAccess", message: "Access denied"}, 403);
 
         await page.goto("/sosialhjelp/soknad");
 
@@ -27,16 +30,7 @@ test.describe("Session Info 403 Error", () => {
     });
 
     test("should display generic error page on other errors (not 403)", async ({page}) => {
-        await page.route("**/informasjon/session", async (route) => {
-            await route.fulfill({
-                status: 500,
-                contentType: "application/json",
-                body: JSON.stringify({
-                    error: "InternalServerError",
-                    message: "Server error",
-                }),
-            });
-        });
+        await msw.mockEndpoint(SESSION_ENDPOINT, {error: "InternalServerError", message: "Server error"}, 500);
 
         await page.goto("/sosialhjelp/soknad");
 
