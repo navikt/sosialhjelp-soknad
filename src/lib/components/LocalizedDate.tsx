@@ -9,7 +9,7 @@ import getLogger from "@log/logger";
  * @example
  *  <LocalizedDate date={"2021-01-01"} /> -> "1. august 2019"
  */
-export const LocalizedDate = ({date}: {date: Date | string | null | undefined}): string => {
+export const LocalizedDate = ({date, locale}: {date: Date | string | null | undefined; locale?: string}): string => {
     if (!date) return "";
 
     const dato = typeof date === "string" ? new Date(date) : date;
@@ -19,5 +19,5 @@ export const LocalizedDate = ({date}: {date: Date | string | null | undefined}):
         return date.toString();
     }
 
-    return format(dato, "PPP", {locale: getDateFnLocale()});
+    return format(dato, "PPP", {locale: getDateFnLocale(locale)});
 };

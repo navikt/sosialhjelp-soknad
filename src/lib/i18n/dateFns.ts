@@ -11,9 +11,8 @@ const dateFnLocales: Record<SupportedLanguage, Locale> = {
  * Returns the date-fns locale object for the current i18next language
  * Logs a warning if the language is not supported, and falls back to "nb".
  */
-export const getDateFnLocale = () => {
+export const getDateFnLocale = (language: string = document.documentElement.lang) => {
     // FIXME: will inhibit SSR with i18next
-    const language = document.documentElement.lang;
 
     // Ensure that the current language is supported
     if (!isSupportedLanguage(language)) {

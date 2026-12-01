@@ -1,30 +1,33 @@
-"use client";
 import {Heading, LinkCard, VStack} from "@navikt/ds-react";
 import {addDays, formatDistance} from "date-fns";
-import {useTranslations} from "next-intl";
+import {getTranslations, getLocale} from "next-intl/server";
 import {redirect} from "next/navigation";
 import {PabegyntSoknad} from "../../../../generated/model/pabegyntSoknad.ts";
 import {LocalizedDate} from "../../../../lib/components/LocalizedDate.tsx";
 import {SoknadSide} from "../../../../components/SoknadSide.tsx";
-import {useFlag} from "../../../../featuretoggles/context.tsx";
 import {getDateFnLocale} from "../../../../lib/i18n/dateFns.ts";
-import {useContextSessionInfo} from "../../../../lib/providers/useContextSessionInfo.ts";
+import {getSessionInfo} from "../../../../generated/ssr";
+import {getFlag, getToggles} from "../../../../featuretoggles/unleash.ts";
+import {LinkCardTitle, LinkCardAnchor, LinkCardDescription} from "@navikt/ds-react/LinkCard";
 
 const DAYS_BEFORE_DELETION = 14;
 
-const getTimeBeforeDeletion = (sistOppdatert: string) =>
+const getTimeBeforeDeletion = (sistOppdatert: string, locale?: string) =>
     formatDistance(addDays(new Date(sistOppdatert), DAYS_BEFORE_DELETION), new Date(), {
-        locale: getDateFnLocale(),
+        locale: getDateFnLocale(locale),
         addSuffix: true,
     });
 
 const getSoknadUri = (soknadId: string, isKort: boolean) =>
     `/sosialhjelp/soknad/skjema${isKort ? "/kort" : ""}/${soknadId}/1`;
 
-const Page = () => {
-    const {open} = useContextSessionInfo();
-    const t = useTranslations("FortsettSoknad");
-    const nyIntroside = useFlag("sosialhjelp.soknad.nyIntroside").enabled;
+const Page = async () => {
+    const {open} = await getSessionInfo();
+    const t = await getTranslations("FortsettSoknad");
+    const locale = await getLocale();
+
+    const toggles = await getToggles();
+    const nyIntroside = getFlag("sosialhjelp.soknad.nyIntroside", toggles).enabled;
     if (!nyIntroside) {
         redirect("/");
     }
@@ -47,14 +50,14 @@ const Page = () => {
                         return (
                             <li key={soknadId}>
                                 <LinkCard data-color="accent">
-                                    <LinkCard.Title>
-                                        <LinkCard.Anchor href={getSoknadUri(soknadId, isKort)}>
-                                            {t("cardTitle")} <LocalizedDate date={sistOppdatert} />
-                                        </LinkCard.Anchor>
-                                    </LinkCard.Title>
-                                    <LinkCard.Description>
-                                        {t("cardDescription")} {getTimeBeforeDeletion(sistOppdatert)}
-                                    </LinkCard.Description>
+                                    <LinkCardTitle>
+                                        <LinkCardAnchor href={getSoknadUri(soknadId, isKort)}>
+                                            {t("cardTitle")} <LocalizedDate date={sistOppdatert} locale={locale} />
+                                        </LinkCardAnchor>
+                                    </LinkCardTitle>
+                                    <LinkCardDescription>
+                                        {t("cardDescription")} {getTimeBeforeDeletion(sistOppdatert, locale)}
+                                    </LinkCardDescription>
                                 </LinkCard>
                             </li>
                         );
