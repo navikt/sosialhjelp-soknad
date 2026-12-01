@@ -6,9 +6,10 @@ import {PabegyntSoknad} from "../../../../generated/model/pabegyntSoknad.ts";
 import {LocalizedDate} from "../../../../lib/components/LocalizedDate.tsx";
 import {SoknadSide} from "../../../../components/SoknadSide.tsx";
 import {getDateFnLocale} from "../../../../lib/i18n/dateFns.ts";
-import {getSessionInfo} from "../../../../generated/ssr";
+import {getGetSessionInfoQueryOptions} from "../../../../generated/ssr";
 import {getFlag, getToggles} from "../../../../featuretoggles/unleash.ts";
 import {LinkCardTitle, LinkCardAnchor, LinkCardDescription} from "@navikt/ds-react/LinkCard";
+import {getQueryClient} from "../../../../api/queryClient.ts";
 
 const DAYS_BEFORE_DELETION = 14;
 
@@ -22,7 +23,7 @@ const getSoknadUri = (soknadId: string, isKort: boolean) =>
     `/sosialhjelp/soknad/skjema${isKort ? "/kort" : ""}/${soknadId}/1`;
 
 const Page = async () => {
-    const {open} = await getSessionInfo();
+    const {open} = await getQueryClient().query(getGetSessionInfoQueryOptions());
     const t = await getTranslations("FortsettSoknad");
     const locale = await getLocale();
 
