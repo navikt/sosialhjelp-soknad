@@ -3,7 +3,7 @@
         "title": "Søknad om økonomisk sosialhjelp",
         "nySoknad": "Start ein ny søknad",
         "fortsettSoknadTitle": "Hald fram på ein søknad du har byrja på",
-        "fortsettSoknadDescription": "Du har {count} påbyrja søknader"
+        "fortsettSoknadDescription": "{count, plural, =1 {Du har 1 påbyrja søknad} other {Du har # påbyrja søknader}}"
     },
     "NySoknad": {
         "title": "Søknad om økonomisk sosialhjelp",
