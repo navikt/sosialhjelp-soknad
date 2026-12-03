@@ -3,7 +3,7 @@
         "title": "Application for financial assistance",
         "nySoknad": "Start a new application",
         "fortsettSoknadTitle": "Continue an application you have started",
-        "fortsettSoknadDescription": "You have {count} started applications"
+        "fortsettSoknadDescription": "{count, plural, =1 {You have 1 started application} other {You have # started applications}}"
     },
     "NySoknad": {
         "title": "Application for financial assistance",
