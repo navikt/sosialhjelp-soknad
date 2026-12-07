@@ -1,8 +1,8 @@
 import {redirect} from "next/navigation";
-import {getUrlFromGoto} from "./getUrlFromGoto.ts";
+import {logger} from "@navikt/next-logger";
+import {BASE_PATH} from "../../../lib/constants.ts";
 
-export async function GET(request: Request) {
-    const {searchParams} = new URL(request.url);
-
-    redirect(getUrlFromGoto(searchParams.get("goto")));
+export async function GET(_request: Request) {
+    logger.info("Redirecting from /link to application start");
+    redirect(BASE_PATH);
 }
