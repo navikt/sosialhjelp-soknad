@@ -3,16 +3,17 @@ import {onLanguageSelect, setParams} from "@navikt/nav-dekoratoren-moduler";
 import {configureLogger} from "@navikt/next-logger";
 import {useContext, useEffect} from "react";
 import {getPathPrefixIncludingLocale} from "../../../getPathPrefixIncludingLocale.ts";
-import {ApplicationSpinner} from "../../../lib/components/animasjoner/ApplicationSpinner.tsx";
 import {BASE_PATH} from "../../../lib/constants.ts";
-import useDecoratorLogin from "../../../lib/hooks/auth/useDecoratorLogin.ts";
 import {DigisosContext} from "../../../lib/providers/DigisosContext.ts";
 
-export default function Template({children}: {children: React.ReactNode}) {
-    configureLogger({basePath: BASE_PATH});
+/**
+ * Holder språket i dekoratøren i synk med siden. Rendrer ingenting.
+ */
+export default function DekoratorSprak() {
     const locale = useContext(DigisosContext)!.locale;
-    // Alt som bruker window eller dekoratøren, må ligge i useEffect: komponenten rendres også på serveren.
+
     useEffect(() => {
+        configureLogger({basePath: BASE_PATH});
         document.documentElement.lang = locale;
         setParams({language: locale}).then(() => {});
         onLanguageSelect(({locale: language, url}) =>
@@ -25,11 +26,5 @@ export default function Template({children}: {children: React.ReactNode}) {
         );
     }, [locale]);
 
-    const {isLoading} = useDecoratorLogin();
-
-    if (isLoading) {
-        return <ApplicationSpinner />;
-    }
-
-    return children;
+    return null;
 }

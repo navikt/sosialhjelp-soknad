@@ -7,6 +7,11 @@ import {getSessionInfo} from "../../../generated";
 
 type SessionResponse = {session: {active?: boolean}};
 
+/**
+ * - "avvist": en redirect til login eller logout er startet. Ikke vis innhold eller hent data.
+ */
+export type Sesjonsstatus = "sjekker" | "godkjent" | "avvist";
+
 const {
     dekoratorLoginBaseUrl,
     dekorator: {dekoratorApiBaseUrl, logoutRedirectUrl},
@@ -15,81 +20,72 @@ const sessionUrl = `${dekoratorLoginBaseUrl}/oauth2/session`;
 const loginUrl = `${dekoratorLoginBaseUrl}/oauth2/login`;
 const authApiUrl = `${dekoratorApiBaseUrl}/auth`;
 
-export const handleSessionCheck = async (
-    isEnabled: boolean,
-    setIsLoading: (loading: boolean) => void,
-    router: ReturnType<typeof useRouter>
-) => {
-    if (!isEnabled) return;
+export const handleSessionCheck = async (router: ReturnType<typeof useRouter>): Promise<Sesjonsstatus> => {
     const redirectUrl = `${loginUrl}?redirect=${window.location.href}`;
 
-    setIsLoading(true);
     try {
-        const response = await fetch(sessionUrl, {
-            method: "get",
-            credentials: "include",
-        });
+        const response = await fetch(sessionUrl, {method: "get", credentials: "include"});
 
-        const {status} = response;
-        if (status === 401) {
+        if (response.status === 401) {
             router.replace(redirectUrl);
-            return;
+            return "avvist";
         }
 
-        if (status === 200) {
-            try {
-                const {
-                    session: {active},
-                }: SessionResponse = await response.json();
-                if (active === false) {
-                    router.replace(redirectUrl);
-                    return;
-                }
-            } catch (error) {
-                getLogger().error(error);
-            }
-            try {
-                const [dekoratorSession, soknadSession] = await Promise.all([
-                    fetch(authApiUrl, {method: "get", credentials: "include"}),
-                    getSessionInfo(),
-                ]);
+        // Andre statuser enn 200 og 401 slipper brukeren videre, som før.
+        if (response.status !== 200) return "godkjent";
 
-                if (!dekoratorSession.ok) {
-                    getLogger().error(
-                        `Failed to fetch dekorator session from ${authApiUrl}: ${dekoratorSession.status} ${dekoratorSession.statusText}`
-                    );
-                    return;
-                }
-                const {userId}: {userId: string} = await dekoratorSession.json();
-                if (userId !== soknadSession.personId) {
-                    getLogger().warn(
-                        `Dekorator userId does not match soknad session personId. ${!userId ? "No userId from dekorator session" : ""}`
-                    );
-                    router.replace(logoutRedirectUrl ?? "");
-                    return;
-                }
-            } catch (error) {
-                getLogger().error(error);
+        try {
+            const {
+                session: {active},
+            }: SessionResponse = await response.json();
+            if (active === false) {
+                router.replace(redirectUrl);
+                return "avvist";
             }
+        } catch (error) {
+            getLogger().error(error);
         }
+
+        const [dekoratorSession, soknadSession] = await Promise.all([
+            fetch(authApiUrl, {method: "get", credentials: "include"}),
+            getSessionInfo(),
+        ]);
+
+        if (!dekoratorSession.ok) {
+            getLogger().error(
+                `Failed to fetch dekorator session from ${authApiUrl}: ${dekoratorSession.status} ${dekoratorSession.statusText}`
+            );
+            return "godkjent";
+        }
+
+        const {userId}: {userId: string} = await dekoratorSession.json();
+        if (userId !== soknadSession.personId) {
+            getLogger().warn(
+                `Dekorator userId does not match soknad session personId. ${!userId ? "No userId from dekorator session" : ""}`
+            );
+            router.replace(logoutRedirectUrl ?? "");
+            return "avvist";
+        }
+
+        return "godkjent";
     } catch (error) {
         getLogger().error(error);
-    } finally {
-        setIsLoading(false);
+        return "godkjent";
     }
 };
 
-const useDecoratorLogin = () => {
+const isEnabled = () => ["prod", "preprod", "dev"].includes(process.env.NEXT_PUBLIC_DIGISOS_ENV!);
+
+const useDecoratorLogin = (): {status: Sesjonsstatus} => {
     const router = useRouter();
-    const [isLoading, setIsLoading] = useState(false);
-    const isEnabled = ["prod", "preprod", "dev"].includes(process.env.NEXT_PUBLIC_DIGISOS_ENV!);
+    const [status, setStatus] = useState<Sesjonsstatus>(isEnabled() ? "sjekker" : "godkjent");
 
     useEffect(() => {
-        handleSessionCheck(isEnabled, setIsLoading, router);
-        // eslint-disable-next-line react-hooks/exhaustive-deps
-    }, [isEnabled]);
+        if (!isEnabled()) return;
+        handleSessionCheck(router).then(setStatus);
+    }, []);
 
-    return {isLoading};
+    return {status};
 };
 
 export default useDecoratorLogin;

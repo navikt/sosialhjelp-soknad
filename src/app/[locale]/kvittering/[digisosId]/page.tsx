@@ -17,7 +17,7 @@ import {SoknadSide} from "../../../../components/SoknadSide.tsx";
 import KvitteringKnapper from "./KvitteringKnapper.tsx";
 import KvitteringProsess from "./KvitteringProsess.tsx";
 import KvitteringInformasjon from "./KvitteringInformasjon.tsx";
-import useDecoratorLogin from "../../../../lib/hooks/auth/useDecoratorLogin.ts";
+import {useSesjonsstatus} from "../../../../lib/auth/Sesjonssjekk.tsx";
 import {useHentKvittering} from "../../../../generated";
 import {ApplicationSpinner} from "../../../../lib/components/animasjoner/ApplicationSpinner.tsx";
 
@@ -30,9 +30,11 @@ export default function KvitteringPage() {
     const {digisosId} = useParams<{digisosId: string}>();
     const language = supportedLanguageOrFallback(useLocale());
     const t = useTranslations("Kvittering");
-    const {data, isPending, error} = useHentKvittering(digisosId, {query: {retry: 0}});
+    const sesjonsstatus = useSesjonsstatus();
+    const {data, isPending, error} = useHentKvittering(digisosId, {
+        query: {retry: 0, enabled: sesjonsstatus === "godkjent"},
+    });
     const router = useRouter();
-    const {isLoading} = useDecoratorLogin();
 
     useEffect(() => {
         document.documentElement.lang = language;
@@ -48,7 +50,7 @@ export default function KvitteringPage() {
         redirect("/");
     }
 
-    if (isLoading || isPending) return <ApplicationSpinner />;
+    if (sesjonsstatus !== "godkjent" || isPending) return <ApplicationSpinner />;
 
     const href = `${digisosConfig.innsynURL}/${language}/soknad/${encodeURIComponent(digisosId)}`;
 

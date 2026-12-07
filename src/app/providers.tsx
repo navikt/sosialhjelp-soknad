@@ -5,6 +5,7 @@ import {IToggle} from "@unleash/nextjs";
 import {Locale, NextIntlClientProvider} from "next-intl";
 import {getQueryClient} from "../api/queryClient";
 import {FlagProvider} from "../featuretoggles/context.tsx";
+import {Sesjonssjekk} from "../lib/auth/Sesjonssjekk.tsx";
 
 interface Props {
     children: React.ReactNode;
@@ -22,7 +23,9 @@ export default function Providers({children, locale, toggles}: Props) {
     return (
         <QueryClientProvider client={queryClient}>
             <FlagProvider toggles={toggles}>
-                <NextIntlClientProvider locale={locale}>{children}</NextIntlClientProvider>
+                <NextIntlClientProvider locale={locale}>
+                    <Sesjonssjekk>{children}</Sesjonssjekk>
+                </NextIntlClientProvider>
             </FlagProvider>
         </QueryClientProvider>
     );

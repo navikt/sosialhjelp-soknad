@@ -22,7 +22,7 @@ import "./lib/i18n/reacti18Next.ts";
 import {getPathPrefixIncludingLocale} from "./getPathPrefixIncludingLocale.ts";
 import {ReactQueryDevtools} from "@tanstack/react-query-devtools";
 import {onLanguageSelect, setParams} from "@navikt/nav-dekoratoren-moduler";
-import useDecoratorLogin from "./lib/hooks/auth/useDecoratorLogin.ts";
+import {useSesjonsstatus} from "./lib/auth/Sesjonssjekk.tsx";
 
 const RedirectToStandard = () => {
     const location = useLocation();
@@ -39,9 +39,11 @@ export default function App() {
         })
     );
 
-    const {isLoading} = useDecoratorLogin();
+    const sesjonsstatus = useSesjonsstatus();
 
-    if (isLoading) {
+    // Skjemaet har mye persondata. Routeren monteres først når sjekken er godkjent,
+    // så ingen av skjemaets queryer starter før det. Ved "avvist" står spinneren til redirecten er ferdig.
+    if (sesjonsstatus !== "godkjent") {
         return <ApplicationSpinner />;
     }
 
