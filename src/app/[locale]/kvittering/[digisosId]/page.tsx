@@ -66,7 +66,6 @@ export default function KvitteringPage() {
             </HStack>
 
             <KvitteringProsess tidspunktSendt={data?.tidspunktSendt} />
-            <KvitteringInformasjon innsynHref={href} />
 
             <InfoCard as="section" data-color="info">
                 <InfoCardHeader icon={<LightBulbIcon aria-hidden />}>
@@ -78,6 +77,8 @@ export default function KvitteringPage() {
                     })}
                 </InfoCardContent>
             </InfoCard>
+
+            <KvitteringInformasjon innsynHref={href} />
 
             <KvitteringKnapper innsynHref={href} soknadPdfUrl={data?.soknadPdfUrl} />
         </SoknadSide>
