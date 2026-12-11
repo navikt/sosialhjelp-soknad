@@ -1,8 +1,8 @@
 "use client";
 
-import {ReactNode, useReducer, useState} from "react";
+import {ReactNode, useReducer} from "react";
 import {initialValideringState, valideringsReducer} from "../validering.ts";
-import {AnalyticsData, DigisosContext} from "./DigisosContext.ts";
+import {DigisosContext} from "./DigisosContext.ts";
 import {SupportedLanguage} from "../i18n/common.ts";
 import {useGetSessionInfo} from "../../generated";
 
@@ -14,14 +14,6 @@ interface Props {
 export const DigisosContextProvider = ({children, locale}: Props) => {
     const [state, dispatch] = useReducer(valideringsReducer, initialValideringState);
 
-    const [analyticsData, setAnalyticsDataState] = useState<AnalyticsData>({});
-    const setAnalyticsData = (data: Partial<AnalyticsData>) => {
-        setAnalyticsDataState((prevData) => ({
-            ...prevData,
-            ...data,
-        }));
-    };
-
     const {data: sessionInfo} = useGetSessionInfo({query: {retry: 0, throwOnError: true}});
 
     if (!sessionInfo) return null;
@@ -29,10 +21,6 @@ export const DigisosContextProvider = ({children, locale}: Props) => {
     return (
         <DigisosContext.Provider
             value={{
-                analytics: {
-                    analyticsData,
-                    setAnalyticsData,
-                },
                 validering: {
                     state,
                     dispatch,

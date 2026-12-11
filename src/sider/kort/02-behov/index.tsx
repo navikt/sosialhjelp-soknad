@@ -8,7 +8,6 @@ import useSituasjon from "../../../lib/hooks/data/kort/useSituasjon.ts";
 import {useNavigate} from "react-router";
 import {SkjemaStegStepper} from "../../../lib/components/SkjemaSteg/SkjemaStegStepper.tsx";
 import {SkjemaStegButtons} from "../../../lib/components/SkjemaSteg/SkjemaStegButtons.tsx";
-import {useAnalyticsContext} from "../../../lib/providers/useAnalyticsContext.ts";
 import {useBegrunnelse} from "../../../lib/hooks/data/useBegrunnelse.tsx";
 import BehovForm, {FormValues} from "./BehovForm.tsx";
 import {DokumentasjonDtoType} from "../../../generated/model";
@@ -35,7 +34,6 @@ const Behov = () => {
         invalidate: invalidateBegrunnelse,
     } = useBegrunnelse();
 
-    const {setAnalyticsData} = useAnalyticsContext();
     const navigate = useNavigate();
     const isKortSoknad = useCurrentSoknadIsKort();
     const soknadId = useSoknadId();
@@ -54,10 +52,8 @@ const Behov = () => {
     const isLoading = isBegrunnelseLoading || isSituasjonLoading;
 
     const onSubmit = (formValues: FormValues) => {
-        const situasjonEndret = formValues.hvaErEndret?.trim() ? "Ja" : "Ikke utfylt";
         const hvaErEndret = formValues.hvaErEndret ?? undefined;
 
-        setAnalyticsData({situasjonEndret});
         updateBegrunnelse({hvaSokesOm: formValues.hvaSokesOm ?? ""});
         updateSituasjonsendring({
             hvaErEndret: hvaErEndret,
