@@ -1,6 +1,5 @@
 import {
     getUpdateOkonomiskOpplysningMutationOptions,
-    getKonverterVedleggMutationOptions,
     getUpdateAdresserMutationOptions,
     getCreateSoknadMutationOptions,
     getSendSoknadMutationOptions,
@@ -12,7 +11,6 @@ import {MutationFunctionContext} from "@tanstack/react-query";
 const nonInvalidatingMutationKeys: string[] = [
     getUpdateOkonomiskOpplysningMutationOptions().mutationKey,
     getSendSoknadMutationOptions().mutationKey,
-    getKonverterVedleggMutationOptions().mutationKey,
     getCreateSoknadMutationOptions().mutationKey,
     getUpdateAdresserMutationOptions().mutationKey,
 ].flat() as string[];
