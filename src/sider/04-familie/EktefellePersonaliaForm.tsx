@@ -11,7 +11,6 @@ import {zodResolver} from "@hookform/resolvers/zod";
 import {ValideringsFeilKode} from "../../lib/validering";
 import {DigisosLanguageKey} from "../../lib/i18n/common.ts";
 import {EktefelleDto, EktefelleInput, SivilstandDtoSivilstatus} from "../../generated/model";
-import getLogger from "@log/logger.ts";
 
 const SivilstatusSchema = z.object({
     navn: z.object({
@@ -67,12 +66,7 @@ export const EktefellePersonaliaForm = ({sivilstatus, ektefelle, setEktefelle}: 
     if (!sivilstatus) return null;
     return (
         <Box className={"bg-gray-100! mb-4"} padding="space-16" borderRadius="4">
-            <form
-                onSubmit={handleSubmit(
-                    (values) => setEktefelle(values as unknown as EktefelleInput),
-                    getLogger().error
-                )}
-            >
+            <form onSubmit={handleSubmit((values) => setEktefelle(values))}>
                 <div className="space-y-4 pb-4">
                     <Heading size={"small"} level={"3"} spacing>
                         {t("familie.sivilstatus.gift.ektefelle.sporsmal")}
