@@ -8,7 +8,6 @@ import {SkjemaStegButtons} from "../../lib/components/SkjemaSteg/SkjemaStegButto
 import {useNavigate} from "react-router";
 import BegrunnelseForm from "./BegrunnelseForm.tsx";
 import {useCurrentSoknadIsKort} from "../../lib/components/SkjemaSteg/useCurrentSoknadIsKort.tsx";
-import {useSoknadId} from "../../lib/hooks/common/useSoknadId.ts";
 import {umamiTrack} from "../../app/umami.ts";
 
 export const Begrunnelse = () => {
@@ -17,14 +16,12 @@ export const Begrunnelse = () => {
 
     const navigate = useNavigate();
     const isKortSoknad = useCurrentSoknadIsKort();
-    const soknadId = useSoknadId();
 
     const goto = async (page: number) => {
         invalidate();
         umamiTrack("Skjemasteg fullført", {
             steg: "2",
             isKortSoknad: isKortSoknad,
-            soknadId: soknadId,
         });
         navigate(`../${page}`);
     };

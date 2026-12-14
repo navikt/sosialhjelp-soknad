@@ -9,7 +9,6 @@ import {SkjemaStegStepper} from "../../lib/components/SkjemaSteg/SkjemaStegStepp
 import {useNavigate} from "react-router";
 import {SkjemaStegButtons} from "../../lib/components/SkjemaSteg/SkjemaStegButtons.tsx";
 import useGrupper from "../../lib/hooks/dokumentasjon/useGrupper.ts";
-import {useSoknadId} from "../../lib/hooks/common/useSoknadId.ts";
 import {UbesvarteOpplysninger} from "./UbesvarteOpplysninger.tsx";
 import {useCallback} from "react";
 import useHasBekreftetUtgifter from "./useHasBekreftetUtgifter.ts";
@@ -21,15 +20,13 @@ export const OkonomiskeOpplysningerView = () => {
     const {t} = useTranslation("skjema");
     const navigate = useNavigate();
     const {hasBekreftet, isLoading: isHasBekreftetLoading} = useHasBekreftetUtgifter();
-    const soknadId = useSoknadId();
 
     const umamiTracker = useCallback(() => {
         umamiTrack("Skjemasteg fullført", {
             steg: "8",
             isKortSoknad: true,
-            soknadId: soknadId,
         });
-    }, [soknadId]);
+    }, []);
 
     if (isLoading || isHasBekreftetLoading) return <ApplicationSpinner />;
 

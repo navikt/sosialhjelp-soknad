@@ -22,13 +22,11 @@ const ArbeidOgFamilie = () => {
 
     const navigate = useNavigate();
     const isKortSoknad = useCurrentSoknadIsKort();
-    const soknadId = useSoknadId();
 
     const gotoPage = async (page: number) => {
         umamiTrack("Skjemasteg fullført", {
             steg: "3",
             isKortSoknad: isKortSoknad,
-            soknadId: soknadId,
         });
         navigate(`../${page}`);
     };
