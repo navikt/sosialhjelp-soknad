@@ -42,7 +42,6 @@ const Behov = () => {
         umamiTrack("Skjemasteg fullført", {
             steg: "2",
             isKortSoknad: isKortSoknad,
-            soknadId: soknadId,
         });
         invalidateSituasjon();
         invalidateBegrunnelse();

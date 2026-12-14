@@ -28,7 +28,6 @@ const Inntekt = () => {
         umamiTrack("Skjemasteg fullført", {
             steg: "4",
             isKortSoknad: isKortSoknad,
-            soknadId: soknadId,
         });
         navigate(`../${page}`);
     };

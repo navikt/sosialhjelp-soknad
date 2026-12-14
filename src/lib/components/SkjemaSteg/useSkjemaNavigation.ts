@@ -1,7 +1,6 @@
 import {useNavigate} from "react-router";
 import {useValideringContext} from "../../providers/useValideringContext.ts";
 import {useCurrentSoknadIsKort} from "./useCurrentSoknadIsKort.tsx";
-import {useSoknadId} from "../../hooks/common/useSoknadId.ts";
 import {umamiTrack} from "../../../app/umami.ts";
 
 /**
@@ -15,7 +14,6 @@ export const useSkjemaNavigation = (steg: number) => {
     } = useValideringContext();
     const navigate = useNavigate();
     const isKortSoknad = useCurrentSoknadIsKort();
-    const soknadId = useSoknadId();
 
     /**
      * Handles navigation between steps.
@@ -43,7 +41,6 @@ export const useSkjemaNavigation = (steg: number) => {
         umamiTrack("Skjemasteg fullført", {
             steg: steg.toString(),
             isKortSoknad: isKortSoknad,
-            soknadId: soknadId,
         });
         dispatch({type: "clearAllValideringsfeil"});
         navigate(`../${newPage}`);

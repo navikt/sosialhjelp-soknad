@@ -44,7 +44,6 @@ export const Personopplysninger = () => {
         if (!validate()) return;
         umamiTrack("Skjemasteg fullført", {
             steg: "1",
-            soknadId: soknadId,
         });
         navigate(`../2`);
     };
