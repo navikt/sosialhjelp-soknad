@@ -9,7 +9,7 @@ import {AdresseForslag} from "../../../generated/model";
 import * as React from "react";
 import {Trans, useTranslation} from "react-i18next";
 import {UseQueryResult} from "@tanstack/react-query";
-import {useAdresseSok} from "../../../generated";
+import {useAdresseSokPost} from "../../../generated";
 
 type AdresseSokChildProps = Pick<UseQueryResult<AdresseForslag[]>, "isPending" | "data">;
 
@@ -24,7 +24,7 @@ const DEBOUNCE_TIMEOUT_MS = 400;
 const FetchAddress = ({children, searchvalue, isOpen}: FetchAddressProps) => {
     const [sokestreng, setSokestreng] = useState<string>("");
     const queryTooShort = (sokestreng?.length ?? 0) < 3;
-    const {data, isPending, isError} = useAdresseSok({sokestreng}, {query: {enabled: !queryTooShort}});
+    const {data, isPending, isError} = useAdresseSokPost({sokestreng}, {query: {enabled: !queryTooShort}});
     // TODO: Change to usehooks-ts useDebounceValue og fjern react-use (og debounce i
     useDebounce(() => setSokestreng(searchvalue ?? ""), DEBOUNCE_TIMEOUT_MS, [searchvalue]);
 

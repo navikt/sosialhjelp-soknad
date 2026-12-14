@@ -2,17 +2,11 @@ import {BodyLong, Heading, Link} from "@navikt/ds-react";
 import {isAxiosError} from "axios";
 import {useLocale, useTranslations} from "next-intl";
 import digisosConfig from "../../lib/config";
-import {
-    InnsendingFeiletError,
-    SendSoknad400,
-    SoknadApiError,
-    SoknadApiErrorError,
-    UnauthorizedMelding,
-} from "../../generated/model";
+import {InnsendingFeiletError, SendSoknad400, SoknadApiError, SoknadApiErrorError} from "../../generated/model";
 import {ErrorType} from "../../lib/api/axiosInstance.ts";
 import * as React from "react";
 
-type InnsendingError = SendSoknad400 | UnauthorizedMelding | SoknadApiError | InnsendingFeiletError | null;
+type InnsendingError = SendSoknad400 | SoknadApiError | InnsendingFeiletError | null;
 
 interface HeadingBodyLongProps {
     heading: React.ReactNode;

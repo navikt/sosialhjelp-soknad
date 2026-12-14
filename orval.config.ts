@@ -14,6 +14,9 @@ export default defineConfig({
                     path: "./src/lib/api/axiosInstance.ts",
                     name: "axiosInstance",
                 },
+                operations: {
+                    adresseSokPost: {query: {useQuery: true}},
+                },
             },
             // Vi bruker ikke mocks enda, og avventer ny versjon av orval
             // som støtter msw v2.

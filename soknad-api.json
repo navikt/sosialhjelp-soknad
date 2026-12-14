@@ -46,16 +46,6 @@
               }
             }
           },
-          "401": {
-            "description": "Unauthorized",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/UnauthorizedMelding"
-                }
-              }
-            }
-          },
           "404": {
             "description": "Not Found",
             "content": {
@@ -68,16 +58,6 @@
           },
           "409": {
             "description": "Conflict",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/SoknadApiError"
-                }
-              }
-            }
-          },
-          "413": {
-            "description": "Content Too Large",
             "content": {
               "*/*": {
                 "schema": {
@@ -159,16 +139,6 @@
               }
             }
           },
-          "401": {
-            "description": "Unauthorized",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/UnauthorizedMelding"
-                }
-              }
-            }
-          },
           "404": {
             "description": "Not Found",
             "content": {
@@ -181,16 +151,6 @@
           },
           "409": {
             "description": "Conflict",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/SoknadApiError"
-                }
-              }
-            }
-          },
-          "413": {
-            "description": "Content Too Large",
             "content": {
               "*/*": {
                 "schema": {
@@ -257,16 +217,6 @@
               }
             }
           },
-          "401": {
-            "description": "Unauthorized",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/UnauthorizedMelding"
-                }
-              }
-            }
-          },
           "404": {
             "description": "Not Found",
             "content": {
@@ -279,16 +229,6 @@
           },
           "409": {
             "description": "Conflict",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/SoknadApiError"
-                }
-              }
-            }
-          },
-          "413": {
-            "description": "Content Too Large",
             "content": {
               "*/*": {
                 "schema": {
@@ -370,16 +310,6 @@
               }
             }
           },
-          "401": {
-            "description": "Unauthorized",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/UnauthorizedMelding"
-                }
-              }
-            }
-          },
           "404": {
             "description": "Not Found",
             "content": {
@@ -392,16 +322,6 @@
           },
           "409": {
             "description": "Conflict",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/SoknadApiError"
-                }
-              }
-            }
-          },
-          "413": {
-            "description": "Content Too Large",
             "content": {
               "*/*": {
                 "schema": {
@@ -468,16 +388,6 @@
               }
             }
           },
-          "401": {
-            "description": "Unauthorized",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/UnauthorizedMelding"
-                }
-              }
-            }
-          },
           "404": {
             "description": "Not Found",
             "content": {
@@ -490,16 +400,6 @@
           },
           "409": {
             "description": "Conflict",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/SoknadApiError"
-                }
-              }
-            }
-          },
-          "413": {
-            "description": "Content Too Large",
             "content": {
               "*/*": {
                 "schema": {
@@ -581,16 +481,6 @@
               }
             }
           },
-          "401": {
-            "description": "Unauthorized",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/UnauthorizedMelding"
-                }
-              }
-            }
-          },
           "404": {
             "description": "Not Found",
             "content": {
@@ -603,16 +493,6 @@
           },
           "409": {
             "description": "Conflict",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/SoknadApiError"
-                }
-              }
-            }
-          },
-          "413": {
-            "description": "Content Too Large",
             "content": {
               "*/*": {
                 "schema": {
@@ -679,16 +559,6 @@
               }
             }
           },
-          "401": {
-            "description": "Unauthorized",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/UnauthorizedMelding"
-                }
-              }
-            }
-          },
           "404": {
             "description": "Not Found",
             "content": {
@@ -701,16 +571,6 @@
           },
           "409": {
             "description": "Conflict",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/SoknadApiError"
-                }
-              }
-            }
-          },
-          "413": {
-            "description": "Content Too Large",
             "content": {
               "*/*": {
                 "schema": {
@@ -785,16 +645,6 @@
               }
             }
           },
-          "401": {
-            "description": "Unauthorized",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/UnauthorizedMelding"
-                }
-              }
-            }
-          },
           "404": {
             "description": "Not Found",
             "content": {
@@ -807,16 +657,6 @@
           },
           "409": {
             "description": "Conflict",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/SoknadApiError"
-                }
-              }
-            }
-          },
-          "413": {
-            "description": "Content Too Large",
             "content": {
               "*/*": {
                 "schema": {
@@ -883,16 +723,6 @@
               }
             }
           },
-          "401": {
-            "description": "Unauthorized",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/UnauthorizedMelding"
-                }
-              }
-            }
-          },
           "404": {
             "description": "Not Found",
             "content": {
@@ -905,16 +735,6 @@
           },
           "409": {
             "description": "Conflict",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/SoknadApiError"
-                }
-              }
-            }
-          },
-          "413": {
-            "description": "Content Too Large",
             "content": {
               "*/*": {
                 "schema": {
@@ -989,16 +809,6 @@
               }
             }
           },
-          "401": {
-            "description": "Unauthorized",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/UnauthorizedMelding"
-                }
-              }
-            }
-          },
           "404": {
             "description": "Not Found",
             "content": {
@@ -1011,16 +821,6 @@
           },
           "409": {
             "description": "Conflict",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/SoknadApiError"
-                }
-              }
-            }
-          },
-          "413": {
-            "description": "Content Too Large",
             "content": {
               "*/*": {
                 "schema": {
@@ -1087,16 +887,6 @@
               }
             }
           },
-          "401": {
-            "description": "Unauthorized",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/UnauthorizedMelding"
-                }
-              }
-            }
-          },
           "404": {
             "description": "Not Found",
             "content": {
@@ -1109,16 +899,6 @@
           },
           "409": {
             "description": "Conflict",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/SoknadApiError"
-                }
-              }
-            }
-          },
-          "413": {
-            "description": "Content Too Large",
             "content": {
               "*/*": {
                 "schema": {
@@ -1193,16 +973,6 @@
               }
             }
           },
-          "401": {
-            "description": "Unauthorized",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/UnauthorizedMelding"
-                }
-              }
-            }
-          },
           "404": {
             "description": "Not Found",
             "content": {
@@ -1215,16 +985,6 @@
           },
           "409": {
             "description": "Conflict",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/SoknadApiError"
-                }
-              }
-            }
-          },
-          "413": {
-            "description": "Content Too Large",
             "content": {
               "*/*": {
                 "schema": {
@@ -1291,16 +1051,6 @@
               }
             }
           },
-          "401": {
-            "description": "Unauthorized",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/UnauthorizedMelding"
-                }
-              }
-            }
-          },
           "404": {
             "description": "Not Found",
             "content": {
@@ -1313,16 +1063,6 @@
           },
           "409": {
             "description": "Conflict",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/SoknadApiError"
-                }
-              }
-            }
-          },
-          "413": {
-            "description": "Content Too Large",
             "content": {
               "*/*": {
                 "schema": {
@@ -1452,16 +1192,6 @@
               }
             }
           },
-          "401": {
-            "description": "Unauthorized",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/UnauthorizedMelding"
-                }
-              }
-            }
-          },
           "404": {
             "description": "Not Found",
             "content": {
@@ -1474,16 +1204,6 @@
           },
           "409": {
             "description": "Conflict",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/SoknadApiError"
-                }
-              }
-            }
-          },
-          "413": {
-            "description": "Content Too Large",
             "content": {
               "*/*": {
                 "schema": {
@@ -1550,16 +1270,6 @@
               }
             }
           },
-          "401": {
-            "description": "Unauthorized",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/UnauthorizedMelding"
-                }
-              }
-            }
-          },
           "404": {
             "description": "Not Found",
             "content": {
@@ -1572,16 +1282,6 @@
           },
           "409": {
             "description": "Conflict",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/SoknadApiError"
-                }
-              }
-            }
-          },
-          "413": {
-            "description": "Content Too Large",
             "content": {
               "*/*": {
                 "schema": {
@@ -1663,16 +1363,6 @@
               }
             }
           },
-          "401": {
-            "description": "Unauthorized",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/UnauthorizedMelding"
-                }
-              }
-            }
-          },
           "404": {
             "description": "Not Found",
             "content": {
@@ -1685,16 +1375,6 @@
           },
           "409": {
             "description": "Conflict",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/SoknadApiError"
-                }
-              }
-            }
-          },
-          "413": {
-            "description": "Content Too Large",
             "content": {
               "*/*": {
                 "schema": {
@@ -1761,16 +1441,6 @@
               }
             }
           },
-          "401": {
-            "description": "Unauthorized",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/UnauthorizedMelding"
-                }
-              }
-            }
-          },
           "404": {
             "description": "Not Found",
             "content": {
@@ -1783,16 +1453,6 @@
           },
           "409": {
             "description": "Conflict",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/SoknadApiError"
-                }
-              }
-            }
-          },
-          "413": {
-            "description": "Content Too Large",
             "content": {
               "*/*": {
                 "schema": {
@@ -1874,16 +1534,6 @@
               }
             }
           },
-          "401": {
-            "description": "Unauthorized",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/UnauthorizedMelding"
-                }
-              }
-            }
-          },
           "404": {
             "description": "Not Found",
             "content": {
@@ -1896,16 +1546,6 @@
           },
           "409": {
             "description": "Conflict",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/SoknadApiError"
-                }
-              }
-            }
-          },
-          "413": {
-            "description": "Content Too Large",
             "content": {
               "*/*": {
                 "schema": {
@@ -1972,16 +1612,6 @@
               }
             }
           },
-          "401": {
-            "description": "Unauthorized",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/UnauthorizedMelding"
-                }
-              }
-            }
-          },
           "404": {
             "description": "Not Found",
             "content": {
@@ -1994,16 +1624,6 @@
           },
           "409": {
             "description": "Conflict",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/SoknadApiError"
-                }
-              }
-            }
-          },
-          "413": {
-            "description": "Content Too Large",
             "content": {
               "*/*": {
                 "schema": {
@@ -2078,16 +1698,6 @@
               }
             }
           },
-          "401": {
-            "description": "Unauthorized",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/UnauthorizedMelding"
-                }
-              }
-            }
-          },
           "404": {
             "description": "Not Found",
             "content": {
@@ -2100,16 +1710,6 @@
           },
           "409": {
             "description": "Conflict",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/SoknadApiError"
-                }
-              }
-            }
-          },
-          "413": {
-            "description": "Content Too Large",
             "content": {
               "*/*": {
                 "schema": {
@@ -2176,16 +1776,6 @@
               }
             }
           },
-          "401": {
-            "description": "Unauthorized",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/UnauthorizedMelding"
-                }
-              }
-            }
-          },
           "404": {
             "description": "Not Found",
             "content": {
@@ -2198,16 +1788,6 @@
           },
           "409": {
             "description": "Conflict",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/SoknadApiError"
-                }
-              }
-            }
-          },
-          "413": {
-            "description": "Content Too Large",
             "content": {
               "*/*": {
                 "schema": {
@@ -2282,16 +1862,6 @@
               }
             }
           },
-          "401": {
-            "description": "Unauthorized",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/UnauthorizedMelding"
-                }
-              }
-            }
-          },
           "404": {
             "description": "Not Found",
             "content": {
@@ -2304,16 +1874,6 @@
           },
           "409": {
             "description": "Conflict",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/SoknadApiError"
-                }
-              }
-            }
-          },
-          "413": {
-            "description": "Content Too Large",
             "content": {
               "*/*": {
                 "schema": {
@@ -2380,16 +1940,6 @@
               }
             }
           },
-          "401": {
-            "description": "Unauthorized",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/UnauthorizedMelding"
-                }
-              }
-            }
-          },
           "404": {
             "description": "Not Found",
             "content": {
@@ -2402,16 +1952,6 @@
           },
           "409": {
             "description": "Conflict",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/SoknadApiError"
-                }
-              }
-            }
-          },
-          "413": {
-            "description": "Content Too Large",
             "content": {
               "*/*": {
                 "schema": {
@@ -2486,16 +2026,6 @@
               }
             }
           },
-          "401": {
-            "description": "Unauthorized",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/UnauthorizedMelding"
-                }
-              }
-            }
-          },
           "404": {
             "description": "Not Found",
             "content": {
@@ -2508,16 +2038,6 @@
           },
           "409": {
             "description": "Conflict",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/SoknadApiError"
-                }
-              }
-            }
-          },
-          "413": {
-            "description": "Content Too Large",
             "content": {
               "*/*": {
                 "schema": {
@@ -2584,16 +2104,6 @@
               }
             }
           },
-          "401": {
-            "description": "Unauthorized",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/UnauthorizedMelding"
-                }
-              }
-            }
-          },
           "404": {
             "description": "Not Found",
             "content": {
@@ -2606,16 +2116,6 @@
           },
           "409": {
             "description": "Conflict",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/SoknadApiError"
-                }
-              }
-            }
-          },
-          "413": {
-            "description": "Content Too Large",
             "content": {
               "*/*": {
                 "schema": {
@@ -2690,16 +2190,6 @@
               }
             }
           },
-          "401": {
-            "description": "Unauthorized",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/UnauthorizedMelding"
-                }
-              }
-            }
-          },
           "404": {
             "description": "Not Found",
             "content": {
@@ -2712,16 +2202,6 @@
           },
           "409": {
             "description": "Conflict",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/SoknadApiError"
-                }
-              }
-            }
-          },
-          "413": {
-            "description": "Content Too Large",
             "content": {
               "*/*": {
                 "schema": {
@@ -2788,16 +2268,6 @@
               }
             }
           },
-          "401": {
-            "description": "Unauthorized",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/UnauthorizedMelding"
-                }
-              }
-            }
-          },
           "404": {
             "description": "Not Found",
             "content": {
@@ -2810,16 +2280,6 @@
           },
           "409": {
             "description": "Conflict",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/SoknadApiError"
-                }
-              }
-            }
-          },
-          "413": {
-            "description": "Content Too Large",
             "content": {
               "*/*": {
                 "schema": {
@@ -2894,16 +2354,6 @@
               }
             }
           },
-          "401": {
-            "description": "Unauthorized",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/UnauthorizedMelding"
-                }
-              }
-            }
-          },
           "404": {
             "description": "Not Found",
             "content": {
@@ -2916,16 +2366,6 @@
           },
           "409": {
             "description": "Conflict",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/SoknadApiError"
-                }
-              }
-            }
-          },
-          "413": {
-            "description": "Content Too Large",
             "content": {
               "*/*": {
                 "schema": {
@@ -2992,16 +2432,6 @@
               }
             }
           },
-          "401": {
-            "description": "Unauthorized",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/UnauthorizedMelding"
-                }
-              }
-            }
-          },
           "404": {
             "description": "Not Found",
             "content": {
@@ -3014,16 +2444,6 @@
           },
           "409": {
             "description": "Conflict",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/SoknadApiError"
-                }
-              }
-            }
-          },
-          "413": {
-            "description": "Content Too Large",
             "content": {
               "*/*": {
                 "schema": {
@@ -3098,16 +2518,6 @@
               }
             }
           },
-          "401": {
-            "description": "Unauthorized",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/UnauthorizedMelding"
-                }
-              }
-            }
-          },
           "404": {
             "description": "Not Found",
             "content": {
@@ -3120,16 +2530,6 @@
           },
           "409": {
             "description": "Conflict",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/SoknadApiError"
-                }
-              }
-            }
-          },
-          "413": {
-            "description": "Content Too Large",
             "content": {
               "*/*": {
                 "schema": {
@@ -3196,16 +2596,6 @@
               }
             }
           },
-          "401": {
-            "description": "Unauthorized",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/UnauthorizedMelding"
-                }
-              }
-            }
-          },
           "404": {
             "description": "Not Found",
             "content": {
@@ -3218,16 +2608,6 @@
           },
           "409": {
             "description": "Conflict",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/SoknadApiError"
-                }
-              }
-            }
-          },
-          "413": {
-            "description": "Content Too Large",
             "content": {
               "*/*": {
                 "schema": {
@@ -3309,16 +2689,6 @@
               }
             }
           },
-          "401": {
-            "description": "Unauthorized",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/UnauthorizedMelding"
-                }
-              }
-            }
-          },
           "404": {
             "description": "Not Found",
             "content": {
@@ -3331,16 +2701,6 @@
           },
           "409": {
             "description": "Conflict",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/SoknadApiError"
-                }
-              }
-            }
-          },
-          "413": {
-            "description": "Content Too Large",
             "content": {
               "*/*": {
                 "schema": {
@@ -3407,16 +2767,6 @@
               }
             }
           },
-          "401": {
-            "description": "Unauthorized",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/UnauthorizedMelding"
-                }
-              }
-            }
-          },
           "404": {
             "description": "Not Found",
             "content": {
@@ -3429,16 +2779,6 @@
           },
           "409": {
             "description": "Conflict",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/SoknadApiError"
-                }
-              }
-            }
-          },
-          "413": {
-            "description": "Content Too Large",
             "content": {
               "*/*": {
                 "schema": {
@@ -3513,16 +2853,6 @@
               }
             }
           },
-          "401": {
-            "description": "Unauthorized",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/UnauthorizedMelding"
-                }
-              }
-            }
-          },
           "404": {
             "description": "Not Found",
             "content": {
@@ -3535,16 +2865,6 @@
           },
           "409": {
             "description": "Conflict",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/SoknadApiError"
-                }
-              }
-            }
-          },
-          "413": {
-            "description": "Content Too Large",
             "content": {
               "*/*": {
                 "schema": {
@@ -3611,16 +2931,6 @@
               }
             }
           },
-          "401": {
-            "description": "Unauthorized",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/UnauthorizedMelding"
-                }
-              }
-            }
-          },
           "404": {
             "description": "Not Found",
             "content": {
@@ -3633,16 +2943,6 @@
           },
           "409": {
             "description": "Conflict",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/SoknadApiError"
-                }
-              }
-            }
-          },
-          "413": {
-            "description": "Content Too Large",
             "content": {
               "*/*": {
                 "schema": {
@@ -3717,16 +3017,6 @@
               }
             }
           },
-          "401": {
-            "description": "Unauthorized",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/UnauthorizedMelding"
-                }
-              }
-            }
-          },
           "404": {
             "description": "Not Found",
             "content": {
@@ -3739,16 +3029,6 @@
           },
           "409": {
             "description": "Conflict",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/SoknadApiError"
-                }
-              }
-            }
-          },
-          "413": {
-            "description": "Content Too Large",
             "content": {
               "*/*": {
                 "schema": {
@@ -3777,113 +3057,6 @@
         },
         "tags": [
           "adresse-controller"
-        ]
-      }
-    },
-    "/vedlegg/konverter": {
-      "post": {
-        "operationId": "konverterVedlegg",
-        "summary": "Konverterer vedlegg til PDF",
-        "requestBody": {
-          "content": {
-            "multipart/form-data": {
-              "schema": {
-                "type": "object",
-                "properties": {
-                  "file": {
-                    "type": "string",
-                    "format": "binary"
-                  }
-                },
-                "required": [
-                  "file"
-                ]
-              }
-            }
-          }
-        },
-        "responses": {
-          "200": {
-            "description": "Vedlegg konvertert til PDF",
-            "content": {
-              "application/pdf": {
-                "schema": {
-                  "type": "string",
-                  "format": "binary"
-                }
-              }
-            }
-          },
-          "400": {
-            "description": "Bad Request",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "type": "object"
-                }
-              }
-            }
-          },
-          "401": {
-            "description": "Unauthorized",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/UnauthorizedMelding"
-                }
-              }
-            }
-          },
-          "404": {
-            "description": "Not Found",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/SoknadApiError"
-                }
-              }
-            }
-          },
-          "409": {
-            "description": "Conflict",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/SoknadApiError"
-                }
-              }
-            }
-          },
-          "413": {
-            "description": "Content Too Large",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/SoknadApiError"
-                }
-              }
-            }
-          },
-          "500": {
-            "description": "Internal Server Error",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "oneOf": [
-                    {
-                      "$ref": "#/components/schemas/SoknadApiError"
-                    },
-                    {
-                      "$ref": "#/components/schemas/InnsendingFeiletError"
-                    }
-                  ]
-                }
-              }
-            }
-          }
-        },
-        "tags": [
-          "file-converter-controller"
         ]
       }
     },
@@ -3922,16 +3095,6 @@
               }
             }
           },
-          "401": {
-            "description": "Unauthorized",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/UnauthorizedMelding"
-                }
-              }
-            }
-          },
           "404": {
             "description": "Not Found",
             "content": {
@@ -3944,16 +3107,6 @@
           },
           "409": {
             "description": "Conflict",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/SoknadApiError"
-                }
-              }
-            }
-          },
-          "413": {
-            "description": "Content Too Large",
             "content": {
               "*/*": {
                 "schema": {
@@ -4020,16 +3173,6 @@
               }
             }
           },
-          "401": {
-            "description": "Unauthorized",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/UnauthorizedMelding"
-                }
-              }
-            }
-          },
           "404": {
             "description": "Not Found",
             "content": {
@@ -4042,16 +3185,6 @@
           },
           "409": {
             "description": "Conflict",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/SoknadApiError"
-                }
-              }
-            }
-          },
-          "413": {
-            "description": "Content Too Large",
             "content": {
               "*/*": {
                 "schema": {
@@ -4126,16 +3259,6 @@
               }
             }
           },
-          "401": {
-            "description": "Unauthorized",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/UnauthorizedMelding"
-                }
-              }
-            }
-          },
           "404": {
             "description": "Not Found",
             "content": {
@@ -4148,16 +3271,6 @@
           },
           "409": {
             "description": "Conflict",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/SoknadApiError"
-                }
-              }
-            }
-          },
-          "413": {
-            "description": "Content Too Large",
             "content": {
               "*/*": {
                 "schema": {
@@ -4223,16 +3336,6 @@
               }
             }
           },
-          "401": {
-            "description": "Unauthorized",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/UnauthorizedMelding"
-                }
-              }
-            }
-          },
           "404": {
             "description": "Not Found",
             "content": {
@@ -4245,16 +3348,6 @@
           },
           "409": {
             "description": "Conflict",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/SoknadApiError"
-                }
-              }
-            }
-          },
-          "413": {
-            "description": "Content Too Large",
             "content": {
               "*/*": {
                 "schema": {
@@ -4286,22 +3379,32 @@
         ]
       }
     },
-    "/informasjon/actions/logg": {
-      "post": {
-        "operationId": "loggFraKlient",
-        "requestBody": {
-          "required": true,
-          "content": {
-            "application/json": {
-              "schema": {
-                "$ref": "#/components/schemas/Logg"
-              }
+    "/informasjon/adressesok": {
+      "get": {
+        "operationId": "adresseSok",
+        "parameters": [
+          {
+            "name": "sokestreng",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
             }
           }
-        },
+        ],
         "responses": {
           "200": {
-            "description": "OK"
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/AdresseForslag"
+                  }
+                }
+              }
+            }
           },
           "400": {
             "description": "Bad Request",
@@ -4309,16 +3412,6 @@
               "*/*": {
                 "schema": {
                   "type": "object"
-                }
-              }
-            }
-          },
-          "401": {
-            "description": "Unauthorized",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/UnauthorizedMelding"
                 }
               }
             }
@@ -4343,8 +3436,76 @@
               }
             }
           },
-          "413": {
-            "description": "Content Too Large",
+          "500": {
+            "description": "Internal Server Error",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "oneOf": [
+                    {
+                      "$ref": "#/components/schemas/SoknadApiError"
+                    },
+                    {
+                      "$ref": "#/components/schemas/InnsendingFeiletError"
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "tags": [
+          "informasjon-ressurs"
+        ]
+      },
+      "post": {
+        "operationId": "adresseSokPost",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AdresseSokInput"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/AdresseForslag"
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Bad Request",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Not Found",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "$ref": "#/components/schemas/SoknadApiError"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Conflict",
             "content": {
               "*/*": {
                 "schema": {
@@ -4376,56 +3537,22 @@
         ]
       }
     },
-    "/dokument/{soknadId}/{type}": {
+    "/informasjon/actions/logg": {
       "post": {
-        "operationId": "saveDokument",
-        "parameters": [
-          {
-            "name": "soknadId",
-            "in": "path",
-            "required": true,
-            "schema": {
-              "type": "string",
-              "format": "uuid"
-            }
-          },
-          {
-            "name": "type",
-            "in": "path",
-            "required": true,
-            "schema": {
-              "type": "string"
-            }
-          }
-        ],
+        "operationId": "loggFraKlient",
         "requestBody": {
+          "required": true,
           "content": {
-            "multipart/form-data": {
+            "application/json": {
               "schema": {
-                "type": "object",
-                "properties": {
-                  "file": {
-                    "type": "string",
-                    "format": "binary"
-                  }
-                },
-                "required": [
-                  "file"
-                ]
+                "$ref": "#/components/schemas/Logg"
               }
             }
           }
         },
         "responses": {
           "200": {
-            "description": "OK",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/DokumentDto"
-                }
-              }
-            }
+            "description": "OK"
           },
           "400": {
             "description": "Bad Request",
@@ -4433,16 +3560,6 @@
               "*/*": {
                 "schema": {
                   "type": "object"
-                }
-              }
-            }
-          },
-          "401": {
-            "description": "Unauthorized",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/UnauthorizedMelding"
                 }
               }
             }
@@ -4459,16 +3576,6 @@
           },
           "409": {
             "description": "Conflict",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/SoknadApiError"
-                }
-              }
-            }
-          },
-          "413": {
-            "description": "Content Too Large",
             "content": {
               "*/*": {
                 "schema": {
@@ -4496,7 +3603,7 @@
           }
         },
         "tags": [
-          "dokument-controller"
+          "informasjon-ressurs"
         ]
       }
     },
@@ -4528,16 +3635,6 @@
               }
             }
           },
-          "401": {
-            "description": "Unauthorized",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/UnauthorizedMelding"
-                }
-              }
-            }
-          },
           "404": {
             "description": "Not Found",
             "content": {
@@ -4550,16 +3647,6 @@
           },
           "409": {
             "description": "Conflict",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/SoknadApiError"
-                }
-              }
-            }
-          },
-          "413": {
-            "description": "Content Too Large",
             "content": {
               "*/*": {
                 "schema": {
@@ -4626,16 +3713,6 @@
               }
             }
           },
-          "401": {
-            "description": "Unauthorized",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/UnauthorizedMelding"
-                }
-              }
-            }
-          },
           "404": {
             "description": "Not Found",
             "content": {
@@ -4648,16 +3725,6 @@
           },
           "409": {
             "description": "Conflict",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/SoknadApiError"
-                }
-              }
-            }
-          },
-          "413": {
-            "description": "Content Too Large",
             "content": {
               "*/*": {
                 "schema": {
@@ -4724,16 +3791,6 @@
               }
             }
           },
-          "401": {
-            "description": "Unauthorized",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/UnauthorizedMelding"
-                }
-              }
-            }
-          },
           "404": {
             "description": "Not Found",
             "content": {
@@ -4746,16 +3803,6 @@
           },
           "409": {
             "description": "Conflict",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/SoknadApiError"
-                }
-              }
-            }
-          },
-          "413": {
-            "description": "Content Too Large",
             "content": {
               "*/*": {
                 "schema": {
@@ -4821,16 +3868,6 @@
               }
             }
           },
-          "401": {
-            "description": "Unauthorized",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/UnauthorizedMelding"
-                }
-              }
-            }
-          },
           "404": {
             "description": "Not Found",
             "content": {
@@ -4843,16 +3880,6 @@
           },
           "409": {
             "description": "Conflict",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/SoknadApiError"
-                }
-              }
-            }
-          },
-          "413": {
-            "description": "Content Too Large",
             "content": {
               "*/*": {
                 "schema": {
@@ -4919,16 +3946,6 @@
               }
             }
           },
-          "401": {
-            "description": "Unauthorized",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/UnauthorizedMelding"
-                }
-              }
-            }
-          },
           "404": {
             "description": "Not Found",
             "content": {
@@ -4941,16 +3958,6 @@
           },
           "409": {
             "description": "Conflict",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/SoknadApiError"
-                }
-              }
-            }
-          },
-          "413": {
-            "description": "Content Too Large",
             "content": {
               "*/*": {
                 "schema": {
@@ -5017,16 +4024,6 @@
               }
             }
           },
-          "401": {
-            "description": "Unauthorized",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/UnauthorizedMelding"
-                }
-              }
-            }
-          },
           "404": {
             "description": "Not Found",
             "content": {
@@ -5039,16 +4036,6 @@
           },
           "409": {
             "description": "Conflict",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/SoknadApiError"
-                }
-              }
-            }
-          },
-          "413": {
-            "description": "Content Too Large",
             "content": {
               "*/*": {
                 "schema": {
@@ -5080,104 +4067,6 @@
         ]
       }
     },
-    "/soknad/hide/{digisosId}": {
-      "get": {
-        "operationId": "skalSkjuleOriginalSoknad",
-        "parameters": [
-          {
-            "name": "digisosId",
-            "in": "path",
-            "required": true,
-            "schema": {
-              "type": "string",
-              "format": "uuid"
-            }
-          }
-        ],
-        "responses": {
-          "200": {
-            "description": "OK",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "type": "boolean"
-                }
-              }
-            }
-          },
-          "400": {
-            "description": "Bad Request",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "type": "object"
-                }
-              }
-            }
-          },
-          "401": {
-            "description": "Unauthorized",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/UnauthorizedMelding"
-                }
-              }
-            }
-          },
-          "404": {
-            "description": "Not Found",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/SoknadApiError"
-                }
-              }
-            }
-          },
-          "409": {
-            "description": "Conflict",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/SoknadApiError"
-                }
-              }
-            }
-          },
-          "413": {
-            "description": "Content Too Large",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/SoknadApiError"
-                }
-              }
-            }
-          },
-          "500": {
-            "description": "Internal Server Error",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "oneOf": [
-                    {
-                      "$ref": "#/components/schemas/SoknadApiError"
-                    },
-                    {
-                      "$ref": "#/components/schemas/InnsendingFeiletError"
-                    }
-                  ]
-                }
-              }
-            }
-          }
-        },
-        "tags": [
-          "skjule-orginal-soknad-controller"
-        ]
-      }
-    },
     "/minesaker/ping": {
       "get": {
         "operationId": "ping",
@@ -5202,16 +4091,6 @@
               }
             }
           },
-          "401": {
-            "description": "Unauthorized",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/UnauthorizedMelding"
-                }
-              }
-            }
-          },
           "404": {
             "description": "Not Found",
             "content": {
@@ -5224,16 +4103,6 @@
           },
           "409": {
             "description": "Conflict",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/SoknadApiError"
-                }
-              }
-            }
-          },
-          "413": {
-            "description": "Content Too Large",
             "content": {
               "*/*": {
                 "schema": {
@@ -5292,16 +4161,6 @@
               }
             }
           },
-          "401": {
-            "description": "Unauthorized",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/UnauthorizedMelding"
-                }
-              }
-            }
-          },
           "404": {
             "description": "Not Found",
             "content": {
@@ -5314,16 +4173,6 @@
           },
           "409": {
             "description": "Conflict",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/SoknadApiError"
-                }
-              }
-            }
-          },
-          "413": {
-            "description": "Content Too Large",
             "content": {
               "*/*": {
                 "schema": {
@@ -5379,16 +4228,6 @@
               }
             }
           },
-          "401": {
-            "description": "Unauthorized",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/UnauthorizedMelding"
-                }
-              }
-            }
-          },
           "404": {
             "description": "Not Found",
             "content": {
@@ -5401,16 +4240,6 @@
           },
           "409": {
             "description": "Conflict",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/SoknadApiError"
-                }
-              }
-            }
-          },
-          "413": {
-            "description": "Content Too Large",
             "content": {
               "*/*": {
                 "schema": {
@@ -5477,16 +4306,6 @@
               }
             }
           },
-          "401": {
-            "description": "Unauthorized",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/UnauthorizedMelding"
-                }
-              }
-            }
-          },
           "404": {
             "description": "Not Found",
             "content": {
@@ -5499,16 +4318,6 @@
           },
           "409": {
             "description": "Conflict",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/SoknadApiError"
-                }
-              }
-            }
-          },
-          "413": {
-            "description": "Content Too Large",
             "content": {
               "*/*": {
                 "schema": {
@@ -5564,16 +4373,6 @@
               }
             }
           },
-          "401": {
-            "description": "Unauthorized",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/UnauthorizedMelding"
-                }
-              }
-            }
-          },
           "404": {
             "description": "Not Found",
             "content": {
@@ -5586,16 +4385,6 @@
           },
           "409": {
             "description": "Conflict",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/SoknadApiError"
-                }
-              }
-            }
-          },
-          "413": {
-            "description": "Content Too Large",
             "content": {
               "*/*": {
                 "schema": {
@@ -5651,16 +4440,6 @@
               }
             }
           },
-          "401": {
-            "description": "Unauthorized",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/UnauthorizedMelding"
-                }
-              }
-            }
-          },
           "404": {
             "description": "Not Found",
             "content": {
@@ -5673,116 +4452,6 @@
           },
           "409": {
             "description": "Conflict",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/SoknadApiError"
-                }
-              }
-            }
-          },
-          "413": {
-            "description": "Content Too Large",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/SoknadApiError"
-                }
-              }
-            }
-          },
-          "500": {
-            "description": "Internal Server Error",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "oneOf": [
-                    {
-                      "$ref": "#/components/schemas/SoknadApiError"
-                    },
-                    {
-                      "$ref": "#/components/schemas/InnsendingFeiletError"
-                    }
-                  ]
-                }
-              }
-            }
-          }
-        },
-        "tags": [
-          "informasjon-ressurs"
-        ]
-      }
-    },
-    "/informasjon/adressesok": {
-      "get": {
-        "operationId": "adresseSok",
-        "parameters": [
-          {
-            "name": "sokestreng",
-            "in": "query",
-            "required": false,
-            "schema": {
-              "type": "string"
-            }
-          }
-        ],
-        "responses": {
-          "200": {
-            "description": "OK",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "type": "array",
-                  "items": {
-                    "$ref": "#/components/schemas/AdresseForslag"
-                  }
-                }
-              }
-            }
-          },
-          "400": {
-            "description": "Bad Request",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "type": "object"
-                }
-              }
-            }
-          },
-          "401": {
-            "description": "Unauthorized",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/UnauthorizedMelding"
-                }
-              }
-            }
-          },
-          "404": {
-            "description": "Not Found",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/SoknadApiError"
-                }
-              }
-            }
-          },
-          "409": {
-            "description": "Conflict",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/SoknadApiError"
-                }
-              }
-            }
-          },
-          "413": {
-            "description": "Content Too Large",
             "content": {
               "*/*": {
                 "schema": {
@@ -5841,16 +4510,6 @@
               }
             }
           },
-          "401": {
-            "description": "Unauthorized",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/UnauthorizedMelding"
-                }
-              }
-            }
-          },
           "404": {
             "description": "Not Found",
             "content": {
@@ -5863,16 +4522,6 @@
           },
           "409": {
             "description": "Conflict",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/SoknadApiError"
-                }
-              }
-            }
-          },
-          "413": {
-            "description": "Content Too Large",
             "content": {
               "*/*": {
                 "schema": {
@@ -5950,130 +4599,12 @@
               }
             }
           },
-          "401": {
-            "description": "Unauthorized",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/UnauthorizedMelding"
-                }
-              }
-            }
-          },
           "404": {
             "description": "Filen ble ikke funnet",
             "content": {}
           },
           "409": {
             "description": "Conflict",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/SoknadApiError"
-                }
-              }
-            }
-          },
-          "413": {
-            "description": "Content Too Large",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/SoknadApiError"
-                }
-              }
-            }
-          },
-          "500": {
-            "description": "Internal Server Error",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "oneOf": [
-                    {
-                      "$ref": "#/components/schemas/SoknadApiError"
-                    },
-                    {
-                      "$ref": "#/components/schemas/InnsendingFeiletError"
-                    }
-                  ]
-                }
-              }
-            }
-          }
-        },
-        "tags": [
-          "dokument-controller"
-        ]
-      },
-      "delete": {
-        "operationId": "deleteDokument",
-        "parameters": [
-          {
-            "name": "soknadId",
-            "in": "path",
-            "required": true,
-            "schema": {
-              "type": "string",
-              "format": "uuid"
-            }
-          },
-          {
-            "name": "dokumentId",
-            "in": "path",
-            "required": true,
-            "schema": {
-              "type": "string",
-              "format": "uuid"
-            }
-          }
-        ],
-        "responses": {
-          "200": {
-            "description": "OK"
-          },
-          "400": {
-            "description": "Bad Request",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "type": "object"
-                }
-              }
-            }
-          },
-          "401": {
-            "description": "Unauthorized",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/UnauthorizedMelding"
-                }
-              }
-            }
-          },
-          "404": {
-            "description": "Not Found",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/SoknadApiError"
-                }
-              }
-            }
-          },
-          "409": {
-            "description": "Conflict",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/SoknadApiError"
-                }
-              }
-            }
-          },
-          "413": {
-            "description": "Content Too Large",
             "content": {
               "*/*": {
                 "schema": {
@@ -6132,16 +4663,6 @@
               }
             }
           },
-          "401": {
-            "description": "Unauthorized",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/UnauthorizedMelding"
-                }
-              }
-            }
-          },
           "404": {
             "description": "Not Found",
             "content": {
@@ -6154,16 +4675,6 @@
           },
           "409": {
             "description": "Conflict",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/SoknadApiError"
-                }
-              }
-            }
-          },
-          "413": {
-            "description": "Content Too Large",
             "content": {
               "*/*": {
                 "schema": {
@@ -6222,16 +4733,6 @@
               }
             }
           },
-          "401": {
-            "description": "Unauthorized",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/UnauthorizedMelding"
-                }
-              }
-            }
-          },
           "404": {
             "description": "Not Found",
             "content": {
@@ -6244,16 +4745,6 @@
           },
           "409": {
             "description": "Conflict",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/SoknadApiError"
-                }
-              }
-            }
-          },
-          "413": {
-            "description": "Content Too Large",
             "content": {
               "*/*": {
                 "schema": {
@@ -6321,16 +4812,6 @@
               }
             }
           },
-          "401": {
-            "description": "Unauthorized",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/UnauthorizedMelding"
-                }
-              }
-            }
-          },
           "404": {
             "description": "Not Found",
             "content": {
@@ -6343,16 +4824,6 @@
           },
           "409": {
             "description": "Conflict",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/SoknadApiError"
-                }
-              }
-            }
-          },
-          "413": {
-            "description": "Content Too Large",
             "content": {
               "*/*": {
                 "schema": {
@@ -6399,18 +4870,11 @@
               "PlanlagtNedetid",
               "PdfGenereringFeilet",
               "NotFound",
-              "DokumentUploadDuplicateFilename",
-              "DokumentKonverteringFeilet",
               "UgyldigInput",
               "GeneralError",
               "Forbidden",
               "NoAccess",
               "SoknadAlleredeSendt",
-              "DokumentUploadError",
-              "DokumentUploadTooLarge",
-              "DokumentUploadUnsupportedMediaType",
-              "DokumentUploadFileEncrypted",
-              "DokumentUploadPossibleVirus",
               "SoknadUpdateConflict",
               "PdlKallFeilet",
               "SokerUnder18",
@@ -6444,18 +4908,6 @@
         "required": [
           "error",
           "responseType"
-        ]
-      },
-      "UnauthorizedMelding": {
-        "type": "object",
-        "properties": {
-          "loginUrl": {
-            "type": "string",
-            "format": "uri"
-          }
-        },
-        "required": [
-          "loginUrl"
         ]
       },
       "InnsendingFeiletError": {
@@ -7818,22 +6270,6 @@
           "type"
         ]
       },
-      "DokumentDto": {
-        "type": "object",
-        "properties": {
-          "dokumentId": {
-            "type": "string",
-            "format": "uuid"
-          },
-          "filnavn": {
-            "type": "string"
-          }
-        },
-        "required": [
-          "dokumentId",
-          "filnavn"
-        ]
-      },
       "DokumentasjonDto": {
         "type": "object",
         "properties": {
@@ -7893,21 +6329,13 @@
           "dokumentasjonStatus": {
             "type": "string",
             "enum": [
-              "LASTET_OPP",
               "FORVENTET",
               "LEVERT_TIDLIGERE"
             ]
-          },
-          "dokumenter": {
-            "type": "array",
-            "items": {
-              "$ref": "#/components/schemas/DokumentDto"
-            }
           }
         },
         "required": [
           "dokumentasjonStatus",
-          "dokumenter",
           "gruppe",
           "type"
         ]
@@ -8706,6 +7134,92 @@
           "useKortSoknad"
         ]
       },
+      "AdresseSokInput": {
+        "type": "object",
+        "properties": {
+          "sokestreng": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        }
+      },
+      "AdresseForslag": {
+        "type": "object",
+        "properties": {
+          "adresse": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "husnummer": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "husbokstav": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "kommunenummer": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "kommunenavn": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "postnummer": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "poststed": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "geografiskTilknytning": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "gatekode": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "bydelsnummer": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "type": {
+            "type": "string",
+            "enum": [
+              "GATEADRESSE",
+              "MATRIKKELADRESSE"
+            ]
+          }
+        },
+        "required": [
+          "type"
+        ]
+      },
       "Logg": {
         "type": "object",
         "properties": {
@@ -9281,81 +7795,6 @@
           "open",
           "personId",
           "userBlocked"
-        ]
-      },
-      "AdresseForslag": {
-        "type": "object",
-        "properties": {
-          "adresse": {
-            "type": [
-              "string",
-              "null"
-            ]
-          },
-          "husnummer": {
-            "type": [
-              "string",
-              "null"
-            ]
-          },
-          "husbokstav": {
-            "type": [
-              "string",
-              "null"
-            ]
-          },
-          "kommunenummer": {
-            "type": [
-              "string",
-              "null"
-            ]
-          },
-          "kommunenavn": {
-            "type": [
-              "string",
-              "null"
-            ]
-          },
-          "postnummer": {
-            "type": [
-              "string",
-              "null"
-            ]
-          },
-          "poststed": {
-            "type": [
-              "string",
-              "null"
-            ]
-          },
-          "geografiskTilknytning": {
-            "type": [
-              "string",
-              "null"
-            ]
-          },
-          "gatekode": {
-            "type": [
-              "string",
-              "null"
-            ]
-          },
-          "bydelsnummer": {
-            "type": [
-              "string",
-              "null"
-            ]
-          },
-          "type": {
-            "type": "string",
-            "enum": [
-              "GATEADRESSE",
-              "MATRIKKELADRESSE"
-            ]
-          }
-        },
-        "required": [
-          "type"
         ]
       },
       "PabegyntSoknadDto": {
