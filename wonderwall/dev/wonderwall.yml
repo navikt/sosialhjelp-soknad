@@ -10,7 +10,7 @@ metadata:
 spec:
   # Tag + digest: digest bestemmer hvilket image som kjøres (reproduserbart).
   # :latest er kun ankerpunktet digestabot bruker for å oppdage nye bygg – ikke fjern den.
-  image: europe-north1-docker.pkg.dev/nais-io/nais/images/wonderwall:latest@sha256:16cc2e297a936d5a9c4b8cba84ca34a8763d4a3b6da65cb88a46103eaca0e133
+  image: europe-north1-docker.pkg.dev/nais-io/nais/images/wonderwall:latest@sha256:5b208872fb5bdbc6f2904a9b19e7de62f12e731ece2d6e338037dbb02a101eda
   port: 8080
   ingresses:
     - "https://www.ansatt.dev.nav.no/sosialhjelp/soknad"
