@@ -10,7 +10,7 @@ const useSlowProcessingWarning = (hasPendingOrProcessing?: boolean) => {
                 pendingSinceRef.current = Date.now();
             }
             const elapsed = Date.now() - pendingSinceRef.current;
-            const remaining = Math.max(0, 3_000 - elapsed);
+            const remaining = Math.max(0, 2_000 - elapsed);
             const timer = setTimeout(() => setShowProcessingWarning(true), remaining);
             return () => clearTimeout(timer);
         } else {
