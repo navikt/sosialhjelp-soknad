@@ -195,7 +195,8 @@
             "FILE_TOO_LARGE": "Filen er for stor (maks 10 MB)",
             "INVALID_FILENAME": "Filnavn kan kun inneholde a-å, 0-9 og tegnene - _ . , ( )",
             "INVALID_PDF": "PDFen er ikke gyldig",
-            "POSSIBLY_INFECTED": "Filen kan være virusinfisert"
+            "POSSIBLY_INFECTED": "Filen kan være virusinfisert",
+            "NOT_VIRUS_SCANNED": "Noe gikk galt, og filen ble ikke lastet opp. Vent litt og prøv på nytt."
         },
         "seOver": "Endret til PDF",
         "slett": "Slett fil",

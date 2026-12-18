@@ -195,7 +195,8 @@
             "FILE_TOO_LARGE": "The file is too large (max 10 MB)",
             "INVALID_FILENAME": "The file name may only contain the letters a–å, the numbers 0–9 and the characters - _ . , ( )",
             "INVALID_PDF": "The PDF is not valid",
-            "POSSIBLY_INFECTED": "The file may be infected with a virus"
+            "POSSIBLY_INFECTED": "The file may be infected with a virus",
+            "NOT_VIRUS_SCANNED": "Something went wrong, and the file was not uploaded. Please wait a moment and try again."
         },
         "seOver": "Changed to PDF",
         "slett": "Delete file",
